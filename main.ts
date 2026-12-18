@@ -1,7 +1,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const line = "Backup Was Decorative (restore found only a screenshot of the database)";
+/* Hinge: the balancer itself becomes the outage, helpfully funnelling
+   every user onto the single burning server instead of away from it. */
+const line =
+  "Load Balancer Unbalanced (it's routing every user to the one server that's on fire)";
 const dir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(dir, { recursive: true });
 writeFileSync(join(dir, "entry.txt"), line + "\n", "utf8");
